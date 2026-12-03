@@ -38,5 +38,3 @@ yarn-error.log*
 /.wrangler/
 /outputs/
 /work/
-
-/studio-*.log
